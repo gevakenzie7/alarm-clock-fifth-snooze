@@ -19,6 +19,7 @@ def main() -> None:
     assert "\n" not in ENTRY, "entry must be one line"
     assert ENTRY.startswith("Fifth snooze."), "the fifth snooze opens it"
     assert "9 a.m. meeting" in ENTRY, "the meeting at stake must show"
+    assert "boss replied 'again?'" in ENTRY, "the boss already answered"
     assert "11 p.m. promise" in ENTRY, "last night's promise is the leverage"
     assert ENTRY.endswith("promise."), "the sting stays on the last word"
 

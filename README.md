@@ -4,6 +4,8 @@ Entry for the make.fun bounty
 [The Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze](https://make.fun/c/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
 ($2 pool, top 3). Free entry. Competition page:
 https://make.fun/c/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31
+Bounty page:
+https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31
 
 [![make.fun](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31.svg)](https://make.fun/c/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
 [![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31/gevakenzie7/alarm-clock-fifth-snooze/rank.svg)](https://make.fun/c/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
